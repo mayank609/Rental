@@ -10,6 +10,8 @@ a chime on the end card. Generated from scratch, so it is safe for ads.
 import sys, wave
 import numpy as np
 
+import utils.transport
+import utils.session
 SR = 44100
 dur = float(sys.argv[1]); out = sys.argv[2]
 cuts = [float(x) for x in sys.argv[3].split(",") if x]
